@@ -1,0 +1,40 @@
+{
+  "name": "voice-mode-orchestrator",
+  "version": "0.1.0",
+  "description": "GSoC 2026 Proof-of-Concept: Voice orchestration layer for Gemini CLI — Live API, barge-in, interruptible tools, pluggable audio, session bridging",
+  "author": "Rithvickkr",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "test:sm": "vitest run src/stateMachine.test.ts",
+    "test:tm": "vitest run src/transcriptManager.test.ts",
+    "test:ih": "vitest run src/interruptHandler.test.ts",
+    "test:to": "vitest run src/toolOrchestrator.test.ts",
+    "test:lc": "vitest run src/liveClient.test.ts",
+    "test:sb": "vitest run src/sessionBridge.test.ts",
+    "test:cb": "vitest run src/circuitBreaker.test.ts",
+    "test:rf": "vitest run src/responseFormatter.test.ts",
+    "demo": "npx tsx src/demo-simulated.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^3.1.1",
+    "tsx": "^4.20.3",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rithvickkr/Voice-Mode-Orchestrator"
+  }
+}
